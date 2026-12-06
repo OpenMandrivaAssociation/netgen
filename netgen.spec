@@ -1,7 +1,7 @@
 Summary:	Netlist comparison (LVS) and format manipulation tool
 Name:		netgen
 Version:	1.5.323
-Release:	1
+Release:	2
 License:	GPL+
 Group:		Sciences/Mathematics
 URL:		http://opencircuitdesign.com/netgen
